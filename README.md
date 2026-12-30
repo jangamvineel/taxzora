@@ -24,11 +24,45 @@ step: the files in this repository are the site. Vercel serves them as they are.
 ├── robots.txt
 ├── sitemap.xml
 └── assets
-    ├── css/styles.css    all styling, mobile-first, single file
-    ├── js/main.js        mobile nav, footer year, contact form handling
-    ├── favicon.svg
-    └── og-image.png      1200x630 social preview image
+    ├── css/styles.css          all styling, mobile-first, single file
+    ├── js/main.js              mobile nav, footer year, contact form handling
+    ├── logo-mark.png           TZ mark only, transparent, used in the header
+    ├── logo-lockup.png         full lockup, transparent, for light backgrounds
+    ├── logo-mark-reverse.png   white/gold/teal mark for dark backgrounds
+    ├── logo-lockup-reverse.png full lockup for dark backgrounds (footer)
+    ├── apple-touch-icon.png    180x180
+    ├── favicon-512.png         source for the SVG favicon
+    ├── favicon.svg             wraps the 128px PNG so every browser gets the mark
+    └── og-image.png            1200x630 social preview image
 ```
+
+## Brand
+
+The logo is the supplied Taxzora Advisory LLC artwork, cut from the original file into
+transparent PNGs: the TZ mark alone for the header, the full lockup for the footer, and
+reversed (white, gold, light teal) versions for dark backgrounds. `favicon.svg`,
+`favicon-512.png`, `apple-touch-icon.png` and `og-image.png` are all generated from the
+same artwork.
+
+| Token | Hex | Used for |
+| --- | --- | --- |
+| Navy | `#002038` | Headings, body ink, primary buttons, dark bands |
+| Deep navy | `#001829` | Dark bands and the footer |
+| Gold | `#B89038` | Logo art, small rules, the button on dark bands |
+| Gold ink | `#7A5C1E` | Gold-toned text on light backgrounds (meets contrast) |
+| Gold soft | `#C8A45E` | Footer column headings |
+| Teal | `#086068` | Links, eyebrows, icons, step numbers, ticks, form focus |
+| Teal light | `#3D9CA1` | Bullets and accents on navy |
+| Teal tint | `#E6F1F1` | Quiet icon plates and status panels |
+| White | `#FFFFFF` | Page surfaces |
+
+Gold is kept for the logo and small accents: as text on white it fails contrast, so
+light-background gold text uses `#7A5C1E` instead. Teal is the working accent on light
+surfaces; on navy it is lightened to `#3D9CA1`.
+
+The legal entity is **Taxzora Advisory LLC**. It appears in the footer copyright and
+legal line and in the About disclosure paragraph; the brand in prose stays "Taxzora".
+
 
 ## Local preview
 
@@ -91,5 +125,8 @@ To collect submissions server-side instead, point the form at a form service:
 
 - Colours, type and spacing are CSS custom properties at the top of `assets/css/styles.css`.
 - The header and footer are repeated in each page; change all three when you change one.
+- The header uses `logo-mark.png` at 44px tall next to the "Taxzora" wordmark. The footer
+  uses `logo-lockup-reverse.png` at 200px wide. Both carry intrinsic `width`/`height`
+  attributes, so keep them in step if you swap the files.
 - Headings use the serif stack, body text the system sans stack. No web fonts are loaded,
   so pages render immediately and work offline.
