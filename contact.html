@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Taxzora — Start Your US Tax Return</title>
+  <meta name="description" content="Contact Taxzora about a US individual tax return. Tell us about your year and we will reply with what the return involves, what we need and what it costs.">
+  <link rel="canonical" href="https://taxzora.com/contact">
+  <meta name="theme-color" content="#0b2236">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Taxzora">
+  <meta property="og:title" content="Contact Taxzora">
+  <meta property="og:description" content="Tell us about your tax year. We reply with what the return involves, what we need from you, and what it costs.">
+  <meta property="og:url" content="https://taxzora.com/contact">
+  <meta property="og:image" content="https://taxzora.com/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/favicon.svg">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/" aria-label="Taxzora home">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+          <rect width="64" height="64" rx="14" fill="#0b2236"></rect>
+          <path d="M16 20h32v6H37v24h-6V26H16z" fill="#f7f5ef"></path>
+          <rect x="16" y="46" width="20" height="3" rx="1.5" fill="#c9a227"></rect>
+        </svg>
+        <span class="brand-name">Taxzora</span>
+        <span class="brand-tag">US individual tax</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+        <span class="sr-only">Menu</span>
+      </button>
+
+      <nav class="nav" id="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/about">About us</a></li>
+          <li><a href="/contact" aria-current="page">Contact us</a></li>
+        </ul>
+        <a class="btn btn-primary" href="#contact-form">Start your return</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="page-head">
+      <div class="wrap">
+        <p class="breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span>Contact us</p>
+        <p class="eyebrow">Contact us</p>
+        <h1>Tell us about your tax year.</h1>
+        <p class="lede">A few sentences is enough to start: what you earned, which state or states you lived in, and anything unusual about the year. We reply with what the return involves, what we need from you, and what it costs.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="contact-grid">
+
+          <div class="form-card">
+            <h2 style="font-size:1.35rem;">Send us a note</h2>
+            <p class="small muted" style="margin-bottom:1.5rem;">Please do not include Social Security numbers, account numbers or document images in this form. We will send you a secure link for anything sensitive.</p>
+
+            <form id="contact-form" data-email="hello@taxzora.com" novalidate>
+              <div class="field-row">
+                <div class="field">
+                  <label for="name">Your name</label>
+                  <input type="text" id="name" name="name" autocomplete="name" required>
+                  <span class="field-error" role="alert" aria-live="polite"></span>
+                </div>
+                <div class="field">
+                  <label for="email">Email address</label>
+                  <input type="email" id="email" name="email" autocomplete="email" required>
+                  <span class="field-error" role="alert" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="field-row">
+                <div class="field">
+                  <label for="phone">Phone <span class="hint">Optional</span></label>
+                  <input type="tel" id="phone" name="phone" autocomplete="tel">
+                </div>
+                <div class="field">
+                  <label for="topic">What do you need?</label>
+                  <select id="topic" name="topic">
+                    <option value="">Select one</option>
+                    <option value="Individual return (Form 1040)">Individual return (Form 1040)</option>
+                    <option value="Self-employed or 1099 income">Self-employed or 1099 income</option>
+                    <option value="Multiple states">Multiple states</option>
+                    <option value="Amended return">Amended return</option>
+                    <option value="Prior-year or late return">Prior-year or late return</option>
+                    <option value="IRS notice or letter">IRS notice or letter</option>
+                    <option value="ITIN application">ITIN application</option>
+                    <option value="Something else">Something else</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="message">Your situation</label>
+                <textarea id="message" name="message" required aria-describedby="message-hint"></textarea>
+                <span class="hint" id="message-hint">For example: two W-2 jobs, some freelance work, moved from Texas to Colorado in July, first time filing in Colorado.</span>
+                <span class="field-error" role="alert" aria-live="polite"></span>
+              </div>
+
+              <button class="btn btn-primary btn-block" type="submit">Send your note</button>
+              <p class="form-note">We aim to reply within one business day. Sending this form does not create a client relationship, and no work begins until you have a written quote.</p>
+              <div class="form-status" id="form-status" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+
+          <aside class="contact-side">
+            <div class="contact-block">
+              <h2>Direct contact</h2>
+              <dl>
+                <dt>Email</dt>
+                <dd><a href="mailto:hello@taxzora.com">hello@taxzora.com</a></dd>
+                <dt>Phone</dt>
+                <dd><a href="tel:+15550123456">(555) 012-3456</a></dd>
+                <dt>Hours</dt>
+                <dd>Monday to Friday, 9am to 6pm</dd>
+                <dt>Service area</dt>
+                <dd>United States, served remotely</dd>
+              </dl>
+            </div>
+
+            <div class="contact-block">
+              <h2>What happens next</h2>
+              <ul class="next-list">
+                <li>We read your note and reply with any questions that matter.</li>
+                <li>You get a written quote and a checklist for your situation.</li>
+                <li>You upload documents through a private link.</li>
+                <li>We prepare the return and send you a draft to review.</li>
+              </ul>
+            </div>
+
+            <div class="contact-block">
+              <h2>Sending documents</h2>
+              <p>Never email a Social Security number, a full bank account number or a photo of your ID. Once we open your file we send a secure upload link and you send everything there.</p>
+              <p class="small muted">If you have already sent something sensitive by email, tell us and we will advise on next steps.</p>
+            </div>
+
+            <div class="contact-block">
+              <h2>Deadlines</h2>
+              <p>The individual filing deadline for most taxpayers is April 15. Returns with an extension run to October 15, but an extension to file is not an extension to pay, so it is worth talking to us before April.</p>
+            </div>
+          </aside>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+              <rect width="64" height="64" rx="14" fill="#12314f"></rect>
+              <path d="M16 20h32v6H37v24h-6V26H16z" fill="#f7f5ef"></path>
+              <rect x="16" y="46" width="20" height="3" rx="1.5" fill="#c9a227"></rect>
+            </svg>
+            <span class="brand-name">Taxzora</span>
+          </div>
+          <p>US individual tax preparation: federal and state returns, amended and prior-year filings, and help with IRS notices.</p>
+          <p>Work happens remotely: documents through a secure link, conversations by phone, email or video.</p>
+        </div>
+
+        <div>
+          <h2>Pages</h2>
+          <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/about">About us</a></li>
+            <li><a href="/contact">Contact us</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2>Contact</h2>
+          <ul>
+            <li><a href="mailto:hello@taxzora.com">hello@taxzora.com</a></li>
+            <li><a href="tel:+15550123456">(555) 012-3456</a></li>
+            <li>Monday to Friday, 9am to 6pm</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span data-year>2026</span> Taxzora. Information on this site is general and is not tax, legal or financial advice. Taxzora does not guarantee any particular refund or outcome. Please do not send Social Security numbers or account numbers by ordinary email.</p>
+        <p><a href="/contact">Get in touch</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/main.js" defer></script>
+</body>
+</html>
